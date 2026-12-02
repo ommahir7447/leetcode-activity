@@ -1,0 +1,12 @@
+{
+  "two-sum": {
+    "difficulty": "Easy",
+    "first_solved": "2026-12-02",
+    "id": "1",
+    "tags": [
+      "Array",
+      "Hash Table"
+    ],
+    "title": "Two Sum"
+  }
+}

@@ -5,11 +5,12 @@ so my contribution graph shows my LeetCode practice days.
 
 | Solved | Easy | Medium | Hard | Global rank | Current streak | Active days (past year) |
 |---|---|---|---|---|---|---|
-| **0** / 4129 | 0 | 0 | 0 | — | 0 days | 0 |
+| **1** / 4129 | 1 | 0 | 0 | — | 1 days | 1 |
 
 ## Recent accepted submissions
 
 | Date | # | Problem | Difficulty |
 |---|---|---|---|
+| 2026-12-02 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy |
 
-Full history by month is in [`logs/`](logs/). Last synced: 02 Dec 2026, 17:37 IST.
+Full history by month is in [`logs/`](logs/). Last synced: 03 Dec 2026, 20:33 IST.
