@@ -1,0 +1,37 @@
+name: Sync LeetCode activity
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # every 3 hours
+  workflow_dispatch:          # "Run workflow" button
+
+permissions:
+  contents: write
+
+concurrency:
+  group: leetcode-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pull LeetCode activity and commit
+        env:
+          LEETCODE_USERNAME: omahir747
+          TIMEZONE: Asia/Kolkata
+          # Commits are authored as you, so they count on your contribution graph.
+          GIT_AUTHOR_NAME: ommahir7447
+          GIT_AUTHOR_EMAIL: 192953047+ommahir7447@users.noreply.github.com
+          GIT_COMMITTER_NAME: ommahir7447
+          GIT_COMMITTER_EMAIL: 192953047+ommahir7447@users.noreply.github.com
+        run: python scripts/sync.py
+
+      - name: Push
+        run: git push
